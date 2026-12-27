@@ -1,4 +1,4 @@
-const dotenv = require("dotenv");
+require("dotenv").config();
 const express = require("express");
 const connectDB = require("./config/database");
 const authRoutes = require("./routes/auth.routes");
